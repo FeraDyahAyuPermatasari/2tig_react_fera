@@ -1,0 +1,96 @@
+{
+  "customers": [
+    { "customerId": "CUST001", "customerName": "Andi Pratama", "email": "andi@email.com", "phone": "081111111001", "loyalty": "Gold" },
+    { "customerId": "CUST002", "customerName": "Siti Rahma", "email": "siti@email.com", "phone": "081111111002", "loyalty": "Silver" },
+    { "customerId": "CUST003", "customerName": "Budi Santoso", "email": "budi@email.com", "phone": "081111111003", "loyalty": "Bronze" },
+    { "customerId": "CUST004", "customerName": "Dewi Lestari", "email": "dewi@email.com", "phone": "081111111004", "loyalty": "Gold" },
+    { "customerId": "CUST005", "customerName": "Rizky Hidayat", "email": "rizky@email.com", "phone": "081111111005", "loyalty": "Silver" },
+    { "customerId": "CUST006", "customerName": "Nadia Putri", "email": "nadia@email.com", "phone": "081111111006", "loyalty": "Bronze" },
+    { "customerId": "CUST007", "customerName": "Fajar Nugroho", "email": "fajar@email.com", "phone": "081111111007", "loyalty": "Gold" },
+    { "customerId": "CUST008", "customerName": "Lina Marlina", "email": "lina@email.com", "phone": "081111111008", "loyalty": "Silver" },
+    { "customerId": "CUST009", "customerName": "Yoga Saputra", "email": "yoga@email.com", "phone": "081111111009", "loyalty": "Bronze" },
+    { "customerId": "CUST010", "customerName": "Citra Ayu", "email": "citra@email.com", "phone": "081111111010", "loyalty": "Gold" },
+    { "customerId": "CUST011", "customerName": "Hendra Wijaya", "email": "hendra@email.com", "phone": "081111111011", "loyalty": "Silver" },
+    { "customerId": "CUST012", "customerName": "Maya Sari", "email": "maya@email.com", "phone": "081111111012", "loyalty": "Bronze" },
+    { "customerId": "CUST013", "customerName": "Agus Salim", "email": "agus@email.com", "phone": "081111111013", "loyalty": "Gold" },
+    { "customerId": "CUST014", "customerName": "Putri Amelia", "email": "putri@email.com", "phone": "081111111014", "loyalty": "Silver" },
+    { "customerId": "CUST015", "customerName": "Dimas Saputra", "email": "dimas@email.com", "phone": "081111111015", "loyalty": "Bronze" },
+    { "customerId": "CUST016", "customerName": "Aulia Rahman", "email": "aulia@email.com", "phone": "081111111016", "loyalty": "Gold" },
+    { "customerId": "CUST017", "customerName": "Sarah Putri", "email": "sarah@email.com", "phone": "081111111017", "loyalty": "Silver" },
+    { "customerId": "CUST018", "customerName": "Reza Maulana", "email": "reza@email.com", "phone": "081111111018", "loyalty": "Bronze" },
+    { "customerId": "CUST019", "customerName": "Intan Permata", "email": "intan@email.com", "phone": "081111111019", "loyalty": "Gold" },
+    { "customerId": "CUST020", "customerName": "Bagas Firmansyah", "email": "bagas@email.com", "phone": "081111111020", "loyalty": "Silver" },
+    { "customerId": "CUST021", "customerName": "Nisa Azzahra", "email": "nisa@email.com", "phone": "081111111021", "loyalty": "Bronze" },
+    { "customerId": "CUST022", "customerName": "Rafi Akbar", "email": "rafi@email.com", "phone": "081111111022", "loyalty": "Gold" },
+    { "customerId": "CUST023", "customerName": "Tari Wulandari", "email": "tari@email.com", "phone": "081111111023", "loyalty": "Silver" },
+    { "customerId": "CUST024", "customerName": "Farhan Hakim", "email": "farhan@email.com", "phone": "081111111024", "loyalty": "Bronze" },
+    { "customerId": "CUST025", "customerName": "Shinta Larasati", "email": "shinta@email.com", "phone": "081111111025", "loyalty": "Gold" },
+    { "customerId": "CUST026", "customerName": "Ilham Ramadhan", "email": "ilham@email.com", "phone": "081111111026", "loyalty": "Silver" },
+    { "customerId": "CUST027", "customerName": "Yuni Kartika", "email": "yuni@email.com", "phone": "081111111027", "loyalty": "Bronze" },
+    { "customerId": "CUST028", "customerName": "Arif Setiawan", "email": "arif@email.com", "phone": "081111111028", "loyalty": "Gold" },
+    { "customerId": "CUST029", "customerName": "Bella Novita", "email": "bella@email.com", "phone": "081111111029", "loyalty": "Silver" },
+    { "customerId": "CUST030", "customerName": "Galih Prakoso", "email": "galih@email.com", "phone": "081111111030", "loyalty": "Bronze" }
+  ],
+
+  "orders": [
+    { "orderId": "ORD001", "customerName": "Andi Pratama", "status": "Completed", "totalPrice": 250000, "orderDate": "2026-01-01" },
+    { "orderId": "ORD002", "customerName": "Siti Rahma", "status": "Pending", "totalPrice": 150000, "orderDate": "2026-01-02" },
+    { "orderId": "ORD003", "customerName": "Budi Santoso", "status": "Cancelled", "totalPrice": 300000, "orderDate": "2026-01-03" },
+    { "orderId": "ORD004", "customerName": "Dewi Lestari", "status": "Completed", "totalPrice": 500000, "orderDate": "2026-01-04" },
+    { "orderId": "ORD005", "customerName": "Rizky Hidayat", "status": "Pending", "totalPrice": 200000, "orderDate": "2026-01-05" },
+    { "orderId": "ORD006", "customerName": "Nadia Putri", "status": "Completed", "totalPrice": 175000, "orderDate": "2026-01-06" },
+    { "orderId": "ORD007", "customerName": "Fajar Nugroho", "status": "Cancelled", "totalPrice": 220000, "orderDate": "2026-01-07" },
+    { "orderId": "ORD008", "customerName": "Lina Marlina", "status": "Pending", "totalPrice": 275000, "orderDate": "2026-01-08" },
+    { "orderId": "ORD009", "customerName": "Yoga Saputra", "status": "Completed", "totalPrice": 125000, "orderDate": "2026-01-09" },
+    { "orderId": "ORD010", "customerName": "Citra Ayu", "status": "Cancelled", "totalPrice": 350000, "orderDate": "2026-01-10" },
+    { "orderId": "ORD011", "customerName": "Hendra Wijaya", "status": "Completed", "totalPrice": 400000, "orderDate": "2026-01-11" },
+    { "orderId": "ORD012", "customerName": "Maya Sari", "status": "Pending", "totalPrice": 210000, "orderDate": "2026-01-12" },
+    { "orderId": "ORD013", "customerName": "Agus Salim", "status": "Completed", "totalPrice": 330000, "orderDate": "2026-01-13" },
+    { "orderId": "ORD014", "customerName": "Putri Amelia", "status": "Cancelled", "totalPrice": 145000, "orderDate": "2026-01-14" },
+    { "orderId": "ORD015", "customerName": "Dimas Saputra", "status": "Pending", "totalPrice": 190000, "orderDate": "2026-01-15" },
+    { "orderId": "ORD016", "customerName": "Aulia Rahman", "status": "Completed", "totalPrice": 260000, "orderDate": "2026-01-16" },
+    { "orderId": "ORD017", "customerName": "Sarah Putri", "status": "Cancelled", "totalPrice": 310000, "orderDate": "2026-01-17" },
+    { "orderId": "ORD018", "customerName": "Reza Maulana", "status": "Pending", "totalPrice": 180000, "orderDate": "2026-01-18" },
+    { "orderId": "ORD019", "customerName": "Intan Permata", "status": "Completed", "totalPrice": 290000, "orderDate": "2026-01-19" },
+    { "orderId": "ORD020", "customerName": "Bagas Firmansyah", "status": "Cancelled", "totalPrice": 410000, "orderDate": "2026-01-20" },
+    { "orderId": "ORD021", "customerName": "Nisa Azzahra", "status": "Pending", "totalPrice": 135000, "orderDate": "2026-01-21" },
+    { "orderId": "ORD022", "customerName": "Rafi Akbar", "status": "Completed", "totalPrice": 375000, "orderDate": "2026-01-22" },
+    { "orderId": "ORD023", "customerName": "Tari Wulandari", "status": "Cancelled", "totalPrice": 220000, "orderDate": "2026-01-23" },
+    { "orderId": "ORD024", "customerName": "Farhan Hakim", "status": "Completed", "totalPrice": 260000, "orderDate": "2026-01-24" },
+    { "orderId": "ORD025", "customerName": "Shinta Larasati", "status": "Pending", "totalPrice": 310000, "orderDate": "2026-01-25" },
+    { "orderId": "ORD026", "customerName": "Ilham Ramadhan", "status": "Completed", "totalPrice": 280000, "orderDate": "2026-01-26" },
+    { "orderId": "ORD027", "customerName": "Yuni Kartika", "status": "Cancelled", "totalPrice": 195000, "orderDate": "2026-01-27" },
+    { "orderId": "ORD028", "customerName": "Arif Setiawan", "status": "Pending", "totalPrice": 340000, "orderDate": "2026-01-28" },
+    { "orderId": "ORD029", "customerName": "Bella Novita", "status": "Completed", "totalPrice": 230000, "orderDate": "2026-01-29" },
+    { "orderId": "ORD030", "customerName": "Galih Prakoso", "status": "Cancelled", "totalPrice": 360000, "orderDate": "2026-01-30" }
+  ],
+  "products": [
+    { "id":1, "name":"Nasi Goreng Spesial", "price":35000, "isNew":true, "img":"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&q=80" },
+    { "id":2, "name":"Soto Ayam Lamongan", "price":28000, "isNew":false, "img":"https://images.unsplash.com/photo-1583577612013-4a4d5b03a929?w=500&q=80" },
+    { "id":3, "name":"Rendang Daging Sapi", "price":55000, "isNew":true, "img":"https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&q=80" },
+    { "id":4, "name":"Gado-Gado Jakarta", "price":22000, "isNew":false, "img":"https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80" },
+    { "id":5, "name":"Mie Goreng Seafood", "price":42000, "isNew":false, "img":"https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=500&q=80" },
+    { "id":6, "name":"Es Teh Susu Boba", "price":18000, "isNew":true, "img":"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" },
+    { "id":7, "name":"Ayam Bakar Taliwang", "price":48000, "isNew":false, "img":"https://images.unsplash.com/photo-1598103442097-8b74394b95c1?w=500&q=80" },
+    { "id":8, "name":"Pisang Goreng Keju", "price":15000, "isNew":false, "img":"https://images.unsplash.com/photo-1568093858174-0f391ea21877?w=500&q=80" }
+  ],
+  "promos": [
+    { "title":"SEDAP DECO", "sub":"Masakan Nusantara Terbaik", "price":"Mulai: Rp 15.000", "img":"https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&q=80" },
+    { "title":"MEGA PROMO", "sub":"Menu & Minuman Segar", "price":"Mulai: Rp 15.000", "img":"https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=300&q=80" },
+    { "title":"PAKET KELUARGA", "sub":"Masakan Nusantara Terbaik", "price":"Mulai: Rp 15.000", "img":"https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=300&q=80" }
+  ],
+  "testimonials": [
+    { "id":1, "name":"Andi Pratama", "role":"PELANGGAN SETIA", "avatar":"https://avatar.iran.liara.run/public/1", "review":"Makanannya enak banget!" },
+    { "id":2, "name":"Siti Rahma", "role":"FOOD BLOGGER", "avatar":"https://avatar.iran.liara.run/public/49", "review":"Kualitas konsisten dan menu selalu fresh." }
+  ],
+  "blogs": [
+    { "date":"12", "month":"MEI", "title":"RESEP RAHASIA NASI GORENG", "excerpt":"Bahan-bahan segar terbaik...", "img":"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&q=80" }
+  ],
+  "customers": [
+    { "customerId": "CUST001", "customerName": "Andi Pratama", "email": "andi@email.com", "phone": "081111111001", "loyalty": "Gold" },
+    { "customerId": "CUST002", "customerName": "Siti Rahma", "email": "siti@email.com", "phone": "081111111002", "loyalty": "Silver" }
+  ],
+  "orders": [
+    { "orderId": "ORD001", "customerName": "Andi Pratama", "status": "Completed", "totalPrice": 250000, "orderDate": "2026-01-01" }
+  ]
+}

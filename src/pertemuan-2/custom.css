@@ -1,0 +1,81 @@
+/* Cyber Neon Bank Theme */
+
+/* Background utama */
+body {
+    font-family: 'Orbitron', 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #0f2027, #05070d 70%);
+    color: #e6f7ff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container utama */
+.card {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    
+    background: rgba(10, 15, 30, 0.7);
+    backdrop-filter: blur(12px);
+    
+    border-radius: 12px;
+    border: 1px solid rgba(0,255,255,0.25);
+
+    box-shadow:
+        0 0 10px rgba(0,255,255,0.2),
+        0 0 25px rgba(0,255,255,0.15),
+        inset 0 0 15px rgba(0,255,255,0.05);
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    font-size: 28px;
+
+    background: linear-gradient(90deg,#00f2ff,#00ffa6,#00f2ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+        0 0 5px #00f2ff,
+        0 0 15px rgba(0,242,255,0.6);
+}
+
+/* Paragraf */
+p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ccefff;
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00f2ff,
+        #00ffa6,
+        #00f2ff,
+        transparent
+    );
+
+    margin: 18px 0;
+
+    box-shadow:
+        0 0 10px rgba(0,255,255,0.6);
+}
+
+/* Greeting */
+small {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+
+    color: #8fdcff;
+    font-style: italic;
+
+    text-shadow: 0 0 6px rgba(0,242,255,0.5);
+}
